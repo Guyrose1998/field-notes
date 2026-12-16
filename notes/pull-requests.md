@@ -1,0 +1,3 @@
+- A pull request lets teammates review and discuss changes before merging into main.
+- Branch protection rules enforce required approvals so unreviewed commits cannot enter main.
+- Pushing new commits to the same branch automatically updates the open pull request.
